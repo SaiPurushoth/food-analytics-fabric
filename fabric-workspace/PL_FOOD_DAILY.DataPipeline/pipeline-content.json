@@ -216,6 +216,12 @@
             "dependencyConditions": [
               "Succeeded"
             ]
+          },
+          {
+            "activity": "10_GOLD_CITY_SALES",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
           }
         ]
       },
@@ -236,6 +242,29 @@
         "dependsOn": [
           {
             "activity": "09_GOLD_DISCOUNT_ANALYSIS",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "TridentNotebook",
+        "typeProperties": {
+          "notebookId": "3866a80c-357f-a89d-4f11-7f8ceb64400e",
+          "workspaceId": "00000000-0000-0000-0000-000000000000"
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "10_GOLD_CITY_SALES",
+        "dependsOn": [
+          {
+            "activity": "05_SILVER_ORDERS",
             "dependencyConditions": [
               "Succeeded"
             ]

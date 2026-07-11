@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "NB_10_GOLD_CITY_SALES"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3866a80c-357f-a89d-4f11-7f8ceb64400e"
+  }
+}
