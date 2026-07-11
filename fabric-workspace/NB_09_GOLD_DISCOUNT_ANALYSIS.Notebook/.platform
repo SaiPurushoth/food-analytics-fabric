@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "NB_09_GOLD_DISCOUNT_ANALYSIS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "68428d66-3c12-8a70-4597-0888a5f58faa"
+  }
+}

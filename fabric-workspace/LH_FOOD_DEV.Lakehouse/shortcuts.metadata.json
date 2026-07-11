@@ -1,0 +1,14 @@
+[
+  {
+    "name": "incoming",
+    "path": "/Files",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Files/incoming",
+        "itemId": "2905ec22-299d-42dd-9d22-f1b6c91436c1",
+        "workspaceId": "3f2b6307-15c2-4ff3-808a-d6f0d2de7bb1"
+      }
+    }
+  }
+]
