@@ -455,15 +455,6 @@ Main learnings:
 
 ---
 
-## Blog
-
-A detailed write-up for this project is available here:
-
-```text
-https://medium.com/@gsaipurushoth7/a-data-engineers-guide-to-dev-to-prod-in-microsoft-fabric-01d073287adc
-```
-
----
 
 ## Author
 
